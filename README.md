@@ -6,7 +6,8 @@
 
 A tiny Python program that writes a single one-line excuse for being
 late to work to `/output/entry.txt`, for the make.fun competition
-linked above.
+linked above:
+https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf
 
 Run it with:
 
